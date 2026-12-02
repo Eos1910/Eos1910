@@ -1,4 +1,3 @@
-
 <h1 align="center">Thet Paing Soe</h1>
 
 <h3 align="center">
@@ -10,15 +9,14 @@
 </p>
 
 <p align="center">
+  <a href="https://instagram.com/thetpaingsoe1910">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <!--
   <a href="https://linkedin.com/in/thetpaingsoe1910">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:thetpaingsoe1910@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://sites.google.com/view/thetpaingsoe1910-resume">
-    <img src="https://img.shields.io/badge/Resume-24292e?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/>
-  </a>
+  -->
 </p>
 
 <p align="center">
