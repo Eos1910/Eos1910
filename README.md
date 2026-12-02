@@ -64,20 +64,3 @@ Outside of technology, I enjoy playing football.
 ![IoT](https://img.shields.io/badge/IoT-0078D4?style=flat-square)
 
 ---
-
-## Selected Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| [Sprint Board](https://github.com/Eos1910/sprint-board) | Full-stack task management application with authentication and calendar integration. | React, TypeScript, Firebase |
-| [VoyagePal](https://github.com/Eos1910/Luggage_Chair_Design-Glut) | Interactive 3D modeling, visualization, and animation. | C++, OpenGL, GLUT |
-
----
-
-## Research
-
-My undergraduate research focused on deep learning-based power side-channel analysis of cryptographic algorithms.
-
-I'm currently working with my former thesis supervisor to develop our findings into a research publication.
-
-**Areas of interest:** Machine Learning, Hardware Security, Cryptography, Embedded Systems.
