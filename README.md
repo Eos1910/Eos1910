@@ -1,22 +1,11 @@
 <h1 align="center">Hey, I'm Thet Paing Soe 👋</h1>
 
-<h3 align="center">
-  Software Engineer & Tech Enthusiast
-</h3>
-
 <p align="center">
-  AI · Robotics · Software Engineering · Cybersecurity
+  Software Engineer & Tech Enthusiast
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/thetpaingsoe1910">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <!--
-  <a href="https://linkedin.com/in/thetpaingsoe1910">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  -->
+  AI · Robotics · Software Development · Cybersecurity
 </p>
 
 ---
