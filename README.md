@@ -1,11 +1,11 @@
-<h1 align="center">Thet Paing Soe</h1>
+<h1 align="center">Hey, I'm Thet Paing Soe 👋</h1>
 
 <h3 align="center">
-  Software Engineer | Computer Science Graduate
+  Software Engineer & Tech Enthusiast
 </h3>
 
 <p align="center">
-  Artificial Intelligence • Robotics • Hardware Security • Embedded Systems
+  AI · Robotics · Software Engineering · Cybersecurity
 </p>
 
 <p align="center">
@@ -23,57 +23,22 @@
 
 ## About Me
 
-I am a Computer Science and Technology graduate from Xiamen University Malaysia with a background in software engineering, machine learning, hardware security, and embedded systems.
+I'm a computer science graduate and software engineer based in Malaysia. I enjoy building software, experimenting with emerging technologies, and figuring out how things work.
 
-My interests lie in understanding how intelligent software can interact reliably with the physical world. I enjoy exploring challenging technical problems, conducting experiments, and translating ideas into practical engineering solutions.
+I'm particularly interested in artificial intelligence, robotics, cybersecurity, and the intersection of software and hardware.
 
-I aspire to develop intelligent technologies that reduce physically demanding and repetitive work and create meaningful benefits for people.
+Outside of technology, I enjoy playing football.
 
-- **Education:** B.Eng. (Honours) in Computer Science and Technology
-- **University:** Xiamen University Malaysia
-- **CGPA:** 3.71/4.00
-- **Academic Scholarship:** 50% Merit Scholarship
-- **Current Role:** Freelance Software Engineer
-- **Currently Based in:** Malaysia
+## What I'm Up To
 
----
-
-## Research Interests
-
-- Artificial Intelligence and Machine Learning
-- Robotics and Autonomous Systems
-- Computer Vision and Robot Perception
-- Hardware Security and Cryptography
-- Embedded Systems and IoT
-
-## Research Experience
-
-### Deep Learning-Based Power Side-Channel Analysis of Selected Cryptographic Algorithms
-
-**Undergraduate Research | Xiamen University Malaysia**
-
-My undergraduate research investigated how physical measurements from embedded devices can reveal information about underlying computational processes.
-
-The research involved classical statistical analysis, profiled deep learning, experimental data collection, and evaluation of cryptographic implementations.
-
-Through this work, I developed practical experience in experimental research, machine learning, embedded hardware, and critical evaluation of model performance.
-
-I am currently working with my thesis supervisor to develop our findings into a journal manuscript.
-
-**Research Tools:** Python, C, Deep Learning, ChipWhisperer-Lite, XMEGA
+- Building software and web applications.
+- Exploring AI, robotics, and autonomous systems.
+- Working on hardware security research.
+- Experimenting with new technologies and side projects.
 
 ---
 
-## Featured Projects
-
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| [Sprint Board](https://github.com/Eos1910/sprint-board) | Full-stack productivity and task management application with authentication and calendar integration. | React, TypeScript, Firebase |
-| [VoyagePal](https://github.com/Eos1910/Luggage_Chair_Design-Glut) | Interactive 3D modeling, visualization, and animation of a luggage chair concept. | C++, OpenGL, GLUT |
-
----
-
-## Technical Toolkit
+## Tech Stack
 
 ### Programming Languages
 
@@ -84,7 +49,7 @@ I am currently working with my thesis supervisor to develop our findings into a 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### Artificial Intelligence & Machine Learning
+### AI & Machine Learning
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
@@ -100,61 +65,30 @@ I am currently working with my thesis supervisor to develop our findings into a 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-### Engineering & Development Tools
+### Tools & Engineering
 
-![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=flat-square)
-![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
-![Bluetooth](https://img.shields.io/badge/Bluetooth_Low_Energy-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-0078D4?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
+![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=flat-square)
+![Bluetooth](https://img.shields.io/badge/Bluetooth_Low_Energy-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-0078D4?style=flat-square)
 
 ---
 
-## Professional Experience
+## Selected Projects
 
-| Role | Organization | Period |
+| Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| Freelance Software Engineer | Self-Employed | Sep 2026 – Present |
-| AI Research Developer Intern | AmCreation Technologies | Sep 2025 – Jan 2026 |
-| IT Student Helper | Xiamen University Malaysia | Nov 2023 – Aug 2026 |
+| [Sprint Board](https://github.com/Eos1910/sprint-board) | Full-stack task management application with authentication and calendar integration. | React, TypeScript, Firebase |
+| [VoyagePal](https://github.com/Eos1910/Luggage_Chair_Design-Glut) | Interactive 3D modeling, visualization, and animation. | C++, OpenGL, GLUT |
 
 ---
 
-## Leadership & Achievements
+## Research
 
-Beyond engineering, I believe in using knowledge, leadership, and collaboration to create opportunities for others.
+My undergraduate research focused on deep learning-based power side-channel analysis of cryptographic algorithms.
 
-- **Founder, Phat Yinn Hlu** — Led a humanitarian fundraising initiative that raised and donated over US$20,000 to people affected by the crisis in Myanmar.
-- **Former President, XMUM Football Club** — Led club operations, sporting events, and student engagement initiatives.
-- **Winner** — XMBA Business Case Study Competition, 2024.
-- **Semifinalist** — SxC InterSummit International Business Case Competition, 2024.
-- **6th Place** — WorldQuant BRAIN XMUM Alphathon, 2023.
-- **Dean's List Award** — Xiamen University Malaysia, 2026.
+I'm currently working with my former thesis supervisor to develop our findings into a research publication.
 
----
-
-## Currently Working On
-
-- Developing an academic manuscript based on my undergraduate research.
-- Expanding my knowledge of AI, robotics, and autonomous systems.
-- Developing freelance software and web applications.
-- Building and documenting my technical project portfolio.
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eos1910&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages"/>
-</p>
-
----
-
-<p align="center">
-  <b>Building technology with purpose.</b>
-</p>
-
-<p align="center">
-  <i>Always learning. Always building. Always improving.</i>
-</p>
+**Areas of interest:** Machine Learning, Hardware Security, Cryptography, Embedded Systems.
