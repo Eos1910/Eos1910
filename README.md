@@ -19,10 +19,6 @@
   -->
 </p>
 
-<p align="center">
-  <i>"I believe the true value of technology lies not only in what it can accomplish, but in whose life it can improve."</i>
-</p>
-
 ---
 
 ## About Me
