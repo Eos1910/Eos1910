@@ -34,7 +34,7 @@ I aspire to develop intelligent technologies that reduce physically demanding an
 - **CGPA:** 3.71/4.00
 - **Academic Scholarship:** 50% Merit Scholarship
 - **Current Role:** Freelance Software Engineer
-- **Based in:** Malaysia
+- **Currently Based in:** Malaysia
 
 ---
 
